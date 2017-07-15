@@ -5,9 +5,9 @@ Información referente a la Base de Datos
 **Tablas:**
 * [alumnos](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-alumnos)
 * [instructores](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-instructores)
-* aviones
-* vuelos
-* pagos
-* dictan
+* [aviones](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-aviones)
+* [vuelos](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-vuelos)
+* [pagos](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-pagos)
+* [dictan](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-dictan)
 
 
