@@ -4,5 +4,5 @@ Información referente a la Base de Datos
 
 **Tablas:**
 * [alumnos](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-alumnos)
-* instructores
+* [instructores](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-instructores)
 
