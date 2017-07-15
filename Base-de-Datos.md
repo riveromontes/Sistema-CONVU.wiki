@@ -11,5 +11,5 @@ Información referente a la Base de Datos
 * [dictan](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-dictan)
 
 **Modelo Entidad-Relación**
-
+![Imagen del modelo entidad relacion](https://github.com/riveromontes/Sistema-CONVU/blob/master/public/img/modelo-entidad-relacion.png)
 
