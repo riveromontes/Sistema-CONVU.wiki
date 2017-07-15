@@ -1,6 +1,6 @@
 ### **Tabla:** vuelos
-* **id:** Numérico, Autoincrementable (Clave Primaria)
-* **id_avion:** Numérico (Clave Foranea)
+* **id:** Entero, Autoincrementable (Clave Primaria)
+* **id_avion:** Entero (Clave Foranea)
 * **fecha:** Fecha
-* **tac_inicial:** Numérico
-* **tac_final:** Numérico
+* **tac_inicial:** Decimal
+* **tac_final:** Decimal
