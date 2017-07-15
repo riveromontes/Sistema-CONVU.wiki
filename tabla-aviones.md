@@ -1,6 +1,6 @@
 ### **Tabla:** aviones
-* **id:** Numérico, Autoincrementable (Clave Primaria)
+* **id:** Entero, Autoincrementable (Clave Primaria)
 * **placa:** String 
 * **marca:** String
 * **modelo:** String
-* **tacometro:** Numérico
+* **tacometro:** Decimal
