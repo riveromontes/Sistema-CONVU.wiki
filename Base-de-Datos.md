@@ -10,4 +10,6 @@ Información referente a la Base de Datos
 * [pagos](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-pagos)
 * [dictan](https://github.com/riveromontes/Sistema-CONVU/wiki/Tabla-dictan)
 
+**Modelo Entidad-Relación**
+
 
